@@ -6,6 +6,6 @@ I also like Scooby Doo.
 
 <img src="header.gif" alt="Scooby-Doo chuckling" width="300">
 
-### Be sure to checkout [CheckMate](get-checkmate.com)
+### Be sure to checkout [CheckMate](https://get-checkmate.com)
 
 <img src="footer.gif" alt="Scooby-Doo chuckling" width="300">
